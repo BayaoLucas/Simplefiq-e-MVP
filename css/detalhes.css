@@ -1,0 +1,134 @@
+/* Prévia visual: cores da marca e fotografias da versão 15. */
+.hero-grid {
+  position: relative;
+}
+.hero-grid::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 0 42% 0 auto;
+  width: 24%;
+  background: repeating-radial-gradient(
+    ellipse at 100% 112%,
+    transparent 0 25px,
+    rgba(202, 237, 213, 0.11) 26px 27px,
+    transparent 28px 43px
+  );
+}
+.hero-copy {
+  padding-block: clamp(36px, 4.5vw, 70px);
+}
+.hero-copy h1 {
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+}
+.shop-photo {
+  margin: 22px 22px 22px 0;
+  min-height: 0;
+  border-radius: 115px 18px 54px 18px;
+  background: #caedd5;
+  box-shadow: -8px 8px 0 var(--brand-surface);
+}
+.shop-photo img {
+  border-radius: inherit;
+}
+.shop-photo::after {
+  display: none;
+}
+.hero-copy .link {
+  border-bottom: 1px solid var(--brand-surface);
+  padding-bottom: 4px;
+}
+.journey {
+  border: 1px solid rgba(24, 60, 41, 0.12);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.journey::after {
+  content: "";
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  position: absolute;
+  top: -62px;
+  right: -18px;
+  border: 1px solid rgba(24, 60, 41, 0.14);
+  box-shadow:
+    0 0 0 10px rgba(255, 255, 255, 0.17),
+    0 0 0 11px rgba(24, 60, 41, 0.08);
+  pointer-events: none;
+  z-index: -1;
+}
+.journey-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px 14px 14px 3px;
+  background: #fff;
+  color: #185439;
+  margin-bottom: 18px;
+}
+.journey-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.journey .service a span {
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  background: rgba(255, 255, 255, 0.58);
+  color: #183c29;
+  flex-shrink: 0;
+}
+.journey .service a:is(:hover, :focus-visible) span {
+  background: #185439;
+  color: white;
+}
+.accordion details[open] {
+  background: #e6f4df;
+  border-radius: 12px;
+  padding-inline: 16px;
+}
+.contact-form:focus-within {
+  border-color: var(--brand-surface);
+}
+@media (min-width: 761px) and (max-width: 950px) {
+  .shop-photo {
+    margin: 16px 16px 16px 0;
+    border-top-left-radius: 74px;
+  }
+}
+@media (max-width: 760px) {
+  .shop-photo {
+    margin: 0 18px 22px 24px;
+    aspect-ratio: 1.8;
+    border-radius: 64px 14px 32px 14px;
+    box-shadow: -5px 5px 0 var(--brand-surface);
+  }
+  .hero-grid::before {
+    inset: 0 0 0 auto;
+    width: 35%;
+  }
+  .hero-copy {
+    padding-block: 28px;
+  }
+  .journey-icon {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 12px;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .journey .service a span,
+  .actions .btn svg {
+    transition: transform 0.18s ease;
+  }
+  .journey .service a:hover span,
+  .actions .btn:hover svg {
+    transform: translateX(2px);
+  }
+}

@@ -1,0 +1,20 @@
+.contact-grid .brand-signature {
+  width: fit-content;
+  margin: clamp(24px, 3vw, 44px) 0 0;
+  color: #101310;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: clamp(1.85rem, 2.8vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+.signature-dot {
+  color: #e64229;
+}
+.contact-info .map-address span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contact-info .map-address:hover {
+  color: #185439;
+}

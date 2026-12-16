@@ -1,0 +1,37 @@
+#areas-atendimento {
+  background: white;
+  padding: 0 0 clamp(48px, 6vw, 84px);
+}
+#areas-atendimento h2 {
+  font-size: clamp(1.8rem, 3.1vw, 3rem);
+  color: var(--ink);
+  margin: 0 0 24px;
+}
+.areas-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(28px, 5vw, 84px);
+  margin: 0;
+}
+.areas-list > div {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.areas-list dt {
+  font-size: 1.13rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.areas-list dd {
+  margin: 5px 0 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+@media (max-width: 650px) {
+  .areas-list {
+    grid-template-columns: 1fr;
+  }
+  .areas-list > div {
+    padding: 14px 0;
+  }
+}
