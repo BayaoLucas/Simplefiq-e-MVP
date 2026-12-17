@@ -30,8 +30,6 @@
 }
 nav > a:not(.btn):hover {
   color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 5px;
 }
 .header .btn {
   background: #fff;
@@ -435,10 +433,6 @@ nav {
   font-size: 20px;
   line-height: 1;
 }
-.service a:hover h3 {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
 .service h3 {
   font-size: clamp(1.14rem, 1.68vw, 1.45rem);
   line-height: 1.18;
@@ -711,10 +705,6 @@ footer .social {
   color: #163728;
   font-weight: 650;
   font-size: 1rem;
-}
-.journey .service a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 .journey .service p {
   font-size: 0.95rem;

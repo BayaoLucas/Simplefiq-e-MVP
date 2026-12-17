@@ -1,0 +1,13 @@
+.plans .plan-card .plans-price {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.plans-price strong {
+  display: block;
+  margin-top: 0.15em;
+  font-size: clamp(2.4rem, 5vw, 3.7rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}

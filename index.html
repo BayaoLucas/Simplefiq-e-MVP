@@ -19,6 +19,8 @@
     <link rel="stylesheet" href="css/detalhes.css" />
     <link rel="stylesheet" href="css/contato.css" />
     <link rel="stylesheet" href="css/areas-atendimento.css" />
+    <link rel="stylesheet" href="css/planos.css" />
+    <link rel="stylesheet" href="css/secoes.css" />
   </head>
   <body>
     <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -46,8 +48,10 @@
           </svg>
         </button>
         <nav id="nav-links" aria-label="Navegação principal">
-          <a href="#inicio">Início</a><a href="#servicos">Soluções</a><a href="#sobre">Sobre nós</a
-          ><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a>
+          <a href="#servicos">Soluções</a>
+          <a href="#planos">Planos</a>
+          <a href="#sobre">Sobre nós</a>
+          <a href="#duvidas">Dúvidas</a>
           <details class="social-menu">
             <summary>Redes sociais</summary>
             <div class="social-options">
@@ -123,7 +127,7 @@
               ></a>
             </div>
           </div>
-          <figure class="shop-photo">
+          <figure class="shop-photo" data-entrada="foto">
             <img
               src="imagens/empreendedores.avif"
               alt="Dois empreendedores de avental no balcão de uma padaria."
@@ -134,9 +138,9 @@
 
       <section class="section" id="servicos">
         <div class="wrap">
-          <div class="section-head"><h2>O que você precisa resolver?</h2></div>
+          <div class="section-head" data-entrada><h2>O que você precisa resolver?</h2></div>
           <div class="journey-grid">
-            <section class="journey">
+            <section class="journey" data-entrada>
               <span class="journey-icon" aria-hidden="true"
                 ><svg
                   viewBox="0 0 24 24"
@@ -172,7 +176,7 @@
                 </li>
               </ul>
             </section>
-            <section class="journey">
+            <section class="journey" data-entrada>
               <span class="journey-icon" aria-hidden="true"
                 ><svg
                   viewBox="0 0 24 24"
@@ -216,7 +220,7 @@
                 </li>
               </ul>
             </section>
-            <section class="journey">
+            <section class="journey" data-entrada>
               <span class="journey-icon" aria-hidden="true"
                 ><svg
                   viewBox="0 0 24 24"
@@ -249,7 +253,7 @@
       </section>
       <section id="areas-atendimento" aria-labelledby="titulo-areas">
         <div class="wrap">
-          <h2 id="titulo-areas">Áreas de atendimento</h2>
+          <h2 id="titulo-areas" data-entrada>Áreas de atendimento</h2>
           <dl class="areas-list">
             <div>
               <dt>MEI (microempreendedor individual)</dt>
@@ -278,9 +282,23 @@
           </dl>
         </div>
       </section>
+      <section class="section plans" id="planos" aria-labelledby="titulo-planos">
+        <div class="wrap plan-grid">
+          <div data-entrada>
+            <h2 id="titulo-planos">Nossos planos</h2>
+            <p>Vai abrir seu MEI ou já tem um negócio? A equipe orienta sobre as opções de atendimento para a sua atividade.</p>
+          </div>
+          <div class="plan-card" data-entrada>
+            <p class="plans-price">Planos a partir de <strong>R$ 69,90</strong></p>
+            <p>Fale com a equipe para saber qual plano atende sua atividade e quais serviços estão incluídos.</p>
+            <a class="btn btn-light" href="https://wa.me/5521981873058?text=Ol%C3%A1%2C%20Simplefiq-e!%20Vi%20os%20planos%20no%20site.%20Quais%20s%C3%A3o%20as%20op%C3%A7%C3%B5es%20para%20o%20meu%20neg%C3%B3cio%3F" target="_blank" rel="noopener noreferrer">Consultar planos pelo WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+      </section>
       <section class="about section" id="sobre">
         <div class="wrap">
-          <div class="about-heading">
+          <div class="about-heading" data-entrada>
             <h2>Sobre nós</h2>
             <p>
               A Simplefiq-e nasceu da experiência da NSG Serviços para aproximar a contabilidade da
@@ -289,21 +307,21 @@
           </div>
           <div class="about-grid">
             <div class="about-copy">
-              <article>
+              <article data-entrada>
                 <h3>Nossa missão</h3>
                 <p>
                   Transformar a vida dos pequenos empresários, tornando sua rotina mais simples por
                   meio de soluções digitais, sem abrir mão do atendimento humanizado.
                 </p>
               </article>
-              <article>
+              <article data-entrada>
                 <h3>Nossa visão</h3>
                 <p>
                   Ser referência nacional em soluções contábeis digitais, mantendo a essência
                   humanizada no atendimento.
                 </p>
               </article>
-              <article>
+              <article data-entrada>
                 <h3>Nossos valores</h3>
                 <p>Qualidade nos serviços, eficiência e transparência em cada etapa.</p>
               </article>
@@ -311,81 +329,9 @@
           </div>
         </div>
       </section>
-      <section class="section plans" id="planos">
-        <div class="wrap plan-grid">
-          <div>
-            <h2>Planos de contabilidade</h2>
-            <p>
-              Converse com a equipe e descubra as opções de atendimento para a sua atividade, com
-              condições apresentadas de forma transparente.
-            </p>
-          </div>
-          <article class="plan-card">
-            <h3>O que você pode consultar</h3>
-            <p>Valores e serviços sob consulta.</p>
-            <ul>
-              <li>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m5 12 4 4L19 6" />
-                </svg>
-                Soluções para MEI e profissionais PJ
-              </li>
-              <li>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m5 12 4 4L19 6" />
-                </svg>
-                Orientação para sua rotina contábil
-              </li>
-              <li>
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m5 12 4 4L19 6" />
-                </svg>
-                Atendimento de acordo com sua necessidade
-              </li>
-            </ul>
-            <a class="btn btn-light" href="#contato" data-service="Consultar planos"
-              >Consultar planos
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 12h14m-6-6 6 6-6 6" /></svg
-            ></a>
-          </article>
-        </div>
-      </section>
       <section class="section faq" id="duvidas">
         <div class="wrap faq-grid">
-          <div>
+          <div data-entrada>
             <h2>Dúvidas frequentes</h2>
             <p>Não encontrou sua resposta? Fale diretamente com a equipe.</p>
             <a class="link" href="#contato"
@@ -489,7 +435,7 @@
       <section class="contact section" id="contato">
         <div class="wrap contact-grid">
           <div>
-            <h2>Fale com a equipe</h2>
+            <h2 data-entrada>Fale com a equipe</h2>
             <p>
               Conte um pouco sobre o que você precisa. Vamos encaminhar você para uma conversa pelo
               WhatsApp.
@@ -707,5 +653,6 @@
     <script src="js/navegacao.js"></script>
     <script src="js/formulario.js"></script>
     <script src="js/privacidade.js"></script>
+    <script src="js/entradas.js"></script>
   </body>
 </html>

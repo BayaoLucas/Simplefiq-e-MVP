@@ -1,0 +1,172 @@
+/* Superfícies das seções. O cabeçalho e o rodapé usam a cor do logotipo. */
+:root {
+  --faixa-inicio: #194c38;
+  --faixa-solucoes: #fff;
+  --faixa-areas: #e6f4e8;
+  --faixa-planos: var(--brand-surface);
+  --faixa-sobre: #f8fbf5;
+  --faixa-duvidas: #c9ead3;
+  --faixa-contato: #fff;
+  --espaco-secao: clamp(56px, 7vw, 108px);
+}
+
+#nav-links > a[aria-current="location"] {
+  background: var(--aba-ativa, #fff);
+  color: var(--texto-aba, #16392a);
+  border-radius: 8px;
+  box-shadow: 0 0 0 5px var(--aba-ativa, #fff);
+}
+#nav-links > [href="#planos"] { --aba-ativa: #175336; --texto-aba: white; }
+#nav-links > [href="#sobre"] { --aba-ativa: var(--faixa-sobre); }
+#nav-links > [href="#duvidas"] { --aba-ativa: var(--faixa-duvidas); }
+
+.hero {
+  background: var(--faixa-inicio);
+  padding-block: clamp(36px, 5.5vw, 86px);
+  overflow: clip;
+}
+.hero .hero-grid {
+  width: min(1180px, calc(100% - 80px));
+  margin-inline: auto;
+  background: transparent;
+  overflow: visible;
+  border-radius: 0;
+  gap: clamp(26px, 5.8vw, 90px);
+}
+.hero-grid::before { display: none; }
+.hero-copy { padding: 0; }
+.hero-copy h1 { font-size: clamp(2.7rem, 4.8vw, 4.9rem); }
+.hero-copy h1 em { color: var(--brand-surface); }
+.hero .shop-photo {
+  margin: 0 0 10px 10px;
+  border-radius: clamp(50px, 8vw, 125px) 24px clamp(44px, 6vw, 92px) 24px;
+  box-shadow: -9px 10px 0 var(--brand-surface);
+  aspect-ratio: auto;
+  min-height: clamp(330px, 30vw, 460px);
+}
+.shop-photo img { object-position: 50% 42%; }
+
+#servicos.section, #areas-atendimento, .plans.section,
+.about.section, .faq.section, .contact.section {
+  padding-block: var(--espaco-secao);
+  margin: 0;
+  border: none;
+}
+#servicos { background: var(--faixa-solucoes); }
+#servicos .section-head {
+  margin: 0 auto clamp(26px, 3.6vw, 52px);
+  text-align: center;
+}
+.journey-grid { gap: clamp(14px, 2vw, 28px); }
+.journey { border: none; border-radius: 26px 26px 26px 7px; }
+.journey:nth-child(1) { background: #e3f3e6; }
+.journey:nth-child(2) { background: #c7ebcf; }
+.journey:nth-child(3) { background: #a9e3b9; }
+.journey-icon { margin-bottom: clamp(18px, 2.8vw, 36px); }
+
+#areas-atendimento { background: var(--faixa-areas); }
+#areas-atendimento .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  gap: clamp(28px, 5vw, 76px);
+  align-items: start;
+  padding-top: 0;
+  border: none;
+}
+#areas-atendimento h2 { margin: 0; max-width: 11ch; }
+.areas-list { column-gap: clamp(16px, 2.8vw, 42px); }
+.areas-list > div { border-color: #abcdb7; }
+
+.plans.section { background: var(--faixa-planos); color: #0c3523; }
+.plan-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .84fr);
+  gap: clamp(32px, 8vw, 120px);
+}
+.plans h2 { font-size: clamp(2.6rem, 5.4vw, 5.6rem); }
+.plan-grid > div:first-child > p { color: #16442d; max-width: 38ch; }
+/* O recorte na base e a linha pontilhada dão ao preço a forma de um recibo. */
+.plans .plan-card {
+  position: relative;
+  padding: clamp(24px, 3.4vw, 48px);
+  background: #fff;
+  border: none;
+  border-radius: 6px 28px 0 0;
+  box-shadow: 7px 8px 0 #228451;
+}
+.plan-card::after {
+  content: "";
+  position: absolute;
+  inset: 100% 0 auto;
+  height: 7px;
+  background: linear-gradient(135deg, white 25%, transparent 25%) 0 0 / 14px 14px repeat-x,
+              linear-gradient(225deg, white 25%, transparent 25%) 0 0 / 14px 14px repeat-x;
+  pointer-events: none;
+}
+.plan-card .plans-price { padding-bottom: 18px; border-bottom: 1px dashed #aac5b6; }
+.plans-price strong { font-size: clamp(3rem, 5.5vw, 5.5rem); color: #174e35; }
+.plans .plan-card .btn { background: #164c34; color: #fff; }
+.plans .plan-card .btn:hover { background: #0c3523; }
+
+.about.section { background: var(--faixa-sobre); }
+.about .wrap { display: block; }
+.about-heading { margin: 0 auto clamp(32px, 4vw, 58px); text-align: center; max-width: 60ch; }
+.about-copy { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 60px); }
+.about-copy article {
+  padding: 20px 0 0;
+  border: none;
+  border-top: 3px solid #57ab74;
+}
+.about-copy article h3 { margin-bottom: 10px; }
+
+.faq.section { background: var(--faixa-duvidas); }
+.faq-grid { align-items: start; }
+.accordion { padding: 6px clamp(14px, 2.8vw, 38px); border-radius: 20px; background: #fff; }
+.accordion details:first-child { border-top: none; }
+.accordion details:last-child { border-bottom: none; }
+.accordion details[open] { background: transparent; padding-inline: 0; }
+.accordion details[open] summary > span { background: #194c38; color: white; }
+.contact.section { background: var(--faixa-contato); }
+.contact-form { border-top: 4px solid var(--brand-surface); }
+
+@media (max-width: 1000px) {
+  .hero .hero-grid { width: calc(100% - 48px); }
+}
+@media (max-width: 760px) {
+  .hero .hero-grid { width: calc(100% - 36px); gap: 26px; }
+  .hero-copy h1 { font-size: clamp(2.38rem, 8.8vw, 3.6rem); }
+  .hero .shop-photo { min-height: 0; aspect-ratio: 1.75; }
+  #areas-atendimento .wrap, .plan-grid, .about-copy { grid-template-columns: minmax(0, 1fr); }
+  #areas-atendimento h2 { max-width: none; }
+  #servicos .section-head, .about-heading { text-align: left; }
+  .about-heading { margin-inline: 0; }
+  .about-copy { gap: 22px; }
+  .about-copy article { padding-top: 14px; }
+  .journey-icon { margin-bottom: 16px; }
+  #nav-links > a[aria-current="location"] { box-shadow: none; border-left: 3px solid currentColor; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy { animation: entrada-secao 550ms ease-out both; }
+  .entrou { animation: entrada-secao 520ms cubic-bezier(.22,.65,.3,1) backwards; }
+  .shop-photo.entrou { animation-name: entrada-foto; animation-duration: 740ms; }
+  .accordion details[open] > p { animation: entrada-resposta 240ms ease-out; }
+  @media (min-width: 761px) {
+    .journey.entrou:nth-child(2), .about-copy .entrou:nth-child(2) { animation-delay: 70ms; }
+    .journey.entrou:nth-child(3), .about-copy .entrou:nth-child(3) { animation-delay: 140ms; }
+  }
+  @media (hover: hover) {
+    .journey-icon { transition: transform 200ms ease-out; }
+    .journey:is(:hover, :focus-within) .journey-icon { transform: rotate(-5deg); }
+  }
+}
+@keyframes entrada-secao {
+  from { opacity: .25; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes entrada-foto {
+  from { opacity: .45; transform: translateY(16px) rotate(1.4deg) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes entrada-resposta {
+  from { opacity: .3; transform: translateY(-5px); }
+  to { opacity: 1; transform: none; }
+}

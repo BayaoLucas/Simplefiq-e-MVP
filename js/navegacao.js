@@ -29,3 +29,26 @@ nav
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeMenu();
 });
+
+const sectionLinks = Array.from(nav.querySelectorAll(':scope > a[href^="#"]'));
+const sections = Array.from(document.querySelectorAll("main > section[id]"));
+let framePending = false;
+function markCurrentSection() {
+  framePending = false;
+  const marker = document.querySelector(".header").offsetHeight + 70;
+  const selected = sections.filter((section) => section.getBoundingClientRect().top <= marker).pop();
+  const activeId = selected?.id === "areas-atendimento" ? "servicos" : selected?.id;
+  sectionLinks.forEach((link) => {
+    if (activeId && link.hash === "#" + activeId) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+}
+function scheduleSectionUpdate() {
+  if (!framePending) {
+    framePending = true;
+    requestAnimationFrame(markCurrentSection);
+  }
+}
+window.addEventListener("scroll", scheduleSectionUpdate, { passive: true });
+window.addEventListener("resize", scheduleSectionUpdate);
+markCurrentSection();
