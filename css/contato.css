@@ -18,3 +18,7 @@
 .contact-info .map-address:hover {
   color: #185439;
 }
+.contact-info > a {
+  justify-self: start;
+  max-width: 100%;
+}

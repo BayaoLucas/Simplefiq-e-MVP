@@ -170,3 +170,18 @@
   from { opacity: .3; transform: translateY(-5px); }
   to { opacity: 1; transform: none; }
 }
+
+.parceiros.section { background: #fff; text-align: center; }
+.parceiros-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 32px;
+  margin-top: 32px;
+}
+.parceiros figure { margin: 0; }
+.parceiro-logo { display: block; width: fit-content; max-width: 100%; margin: 0 auto 12px; }
+.parceiro-logo img { display: block; width: 185px; height: auto; }
+@media (max-width: 600px) {
+  .parceiros-conteudo { flex-direction: column; }
+}
